@@ -1,0 +1,20 @@
+# build-software-package
+
+Plan and implement reproducible software packages, distribution channels, container images, GitHub Releases, CI and test workflows, and a project-specific README. Ask for the desired scope in one compact interview before changing the repository.
+
+Read [SKILL.md](SKILL.md) for the workflow and linked resources. This is the canonical standalone skill repository used by [Recipkg](https://github.com/recipkg/recipkg).
+
+## Use as a project submodule
+
+```sh
+git submodule add https://github.com/recipkg/build-software-package.git .agents/skills/build-software-package
+git submodule update --init --recursive
+```
+
+Keep the same repository across projects. Review upstream changes and local work before checking out a new commit, then explicitly commit the consumer gitlink. Do not copy and hand-maintain a second skill or overwrite custom modifications.
+
+This repository is also a Markdown-only Recipkg skill recipe: validate with `recipkg check .`, then pack it outside this directory. [License](LICENSE.md).
+
+## 中文
+
+本仓库只维护 `build-software-package` 技能。不同项目应把此同一仓库作为固定提交的 Git 子模块引用，不复制技能正文。修改先回本仓库，再更新项目指针；注意保护本地改动。技能入口与说明见 [SKILL.md](SKILL.md)。
